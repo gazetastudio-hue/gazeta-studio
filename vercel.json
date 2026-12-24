@@ -1,8 +1,222 @@
 {
   "crons": [
-    { "path": "/api/supabase-ping", "schedule": "0 5 * * *" },
-    { "path": "/api/supabase-ping", "schedule": "0 11 * * *" },
-    { "path": "/api/supabase-ping", "schedule": "0 17 * * *" },
-    { "path": "/api/supabase-ping", "schedule": "0 23 * * *" }
+    {
+      "path": "/api/supabase-ping",
+      "schedule": "0 5 * * *"
+    },
+    {
+      "path": "/api/supabase-ping",
+      "schedule": "0 11 * * *"
+    },
+    {
+      "path": "/api/supabase-ping",
+      "schedule": "0 17 * * *"
+    },
+    {
+      "path": "/api/supabase-ping",
+      "schedule": "0 23 * * *"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/bauhaus.html",
+      "destination": "/coleccion/bauhaus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/bauhaus/index.html",
+      "destination": "/coleccion/bauhaus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/dimension.html",
+      "destination": "/coleccion/dimension/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/dimension/index.html",
+      "destination": "/coleccion/dimension/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/eclectic.html",
+      "destination": "/coleccion/eclectic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/eclectic/index.html",
+      "destination": "/coleccion/eclectic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/ethereum.html",
+      "destination": "/coleccion/ethereum/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/ethereum/index.html",
+      "destination": "/coleccion/ethereum/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/nordic.html",
+      "destination": "/coleccion/nordic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/nordic/index.html",
+      "destination": "/coleccion/nordic/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/popart.html",
+      "destination": "/coleccion/popart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/popart/index.html",
+      "destination": "/coleccion/popart/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/textures.html",
+      "destination": "/coleccion/textures/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coleccion/textures/index.html",
+      "destination": "/coleccion/textures/",
+      "statusCode": 301
+    },
+    {
+      "source": "/colecciones.html",
+      "destination": "/colecciones/",
+      "statusCode": 301
+    },
+    {
+      "source": "/colecciones/index.html",
+      "destination": "/colecciones/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contacto.html",
+      "destination": "/contacto/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contacto/index.html",
+      "destination": "/contacto/",
+      "statusCode": 301
+    },
+    {
+      "source": "/empresas.html",
+      "destination": "/empresas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/empresas/index.html",
+      "destination": "/empresas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gracias.html",
+      "destination": "/gracias/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gracias/index.html",
+      "destination": "/gracias/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/aviso-legal.html",
+      "destination": "/legal/aviso-legal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/aviso-legal/index.html",
+      "destination": "/legal/aviso-legal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/condiciones-venta.html",
+      "destination": "/legal/condiciones-venta/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/condiciones-venta/index.html",
+      "destination": "/legal/condiciones-venta/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/cookies.html",
+      "destination": "/legal/cookies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/cookies/index.html",
+      "destination": "/legal/cookies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/envios-devoluciones.html",
+      "destination": "/legal/envios-devoluciones/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/envios-devoluciones/index.html",
+      "destination": "/legal/envios-devoluciones/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/privacidad.html",
+      "destination": "/legal/privacidad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/privacidad/index.html",
+      "destination": "/legal/privacidad/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/terminos.html",
+      "destination": "/legal/terminos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal/terminos/index.html",
+      "destination": "/legal/terminos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sobre-nosotros.html",
+      "destination": "/sobre-nosotros/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sobre-nosotros/index.html",
+      "destination": "/sobre-nosotros/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tienda.html",
+      "destination": "/tienda/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tienda/index.html",
+      "destination": "/tienda/",
+      "statusCode": 301
+    },
+    {
+      "source": "/manifiesto.html",
+      "destination": "/sobre-nosotros/",
+      "statusCode": 301
+    }
   ]
 }
